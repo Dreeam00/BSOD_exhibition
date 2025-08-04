@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VMware ESXi PSOD</title>
+    <style>
+        body {
+            background-color: #500050; /* Purple */
+            color: #FFFFFF;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.2;
+            padding: 10px;
+            white-space: pre;
+        }
+    </style>
+</head>
+<body>
+VMware ESXi 6.7.0 [Releasebuild-8169922 x86_64]
+#PF Exception 14 in world 123456:vmm0:Win10_VM IP 0x41801a2b3c4d addr 0x12345678
+
+PTEs:0x1001001;0x1002001;0x1003001;0x0;
+
+Cr2: 0x12345678  Cr3: 0x12345678  Cr4: 0x12345678
+
+Backtrace:
+0x41801a2b3c4d:[0x41801a2b3c4d]VmMem_Map@vmkernel#nover+0x123
+0x41801a2b3c4d:[0x41801a2b3c4d]VmMem_Map@vmkernel#nover+0x123
+0x41801a2b3c4d:[0x41801a2b3c4d]VmMem_Map@vmkernel#nover+0x123
+
+Coredump to disk. Slot 1 of 1.
+DiskDump: FAILED: Couldn't create dump file. Couldn't mount disk.
+
+No place on disk to dump data.
+
+Rebooting in 30 seconds...
+</body>
+</html>

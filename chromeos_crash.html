@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ChromeOS Recovery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #5A5A5A;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            width: 80%;
+            max-width: 600px;
+        }
+        .icon-container {
+            margin-bottom: 40px;
+        }
+        .puzzle-piece {
+            width: 80px;
+            height: 80px;
+            background-color: #E0E0E0;
+            position: relative;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .puzzle-piece::before {
+            content: '?';
+            font-size: 50px;
+            color: #757575;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        h1 {
+            font-size: 24px;
+            font-weight: 500;
+            color: #212121;
+            margin: 0 0 16px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        .model-info {
+            margin-top: 30px;
+            color: #757575;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon-container">
+            <div class="puzzle-piece"></div>
+        </div>
+        <h1>Chrome OS is missing or damaged.</h1>
+        <p>Please insert a recovery USB stick or SD card.</p>
+        <p class="model-info">Model: SNOW.A-D 2A74</p>
+    </div>
+</body>
+</html>

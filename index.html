@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSOD展 - The Curated Collection</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        .museum-nav {
+            background-color: rgba(0, 0, 128, 0.9); /* Dark Blue */
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #000080;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .museum-nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .museum-nav .logo { font-size: 1.5rem; font-weight: bold; color: #FFFFFF; }
+        .museum-nav .nav-links a {
+            margin-left: 20px;
+            font-weight: bold;
+            color: #FFFFFF;
+        }
+        .department {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--color-border);
+        }
+        .department:last-child { border-bottom: none; }
+        .department-title {
+            font-size: 2.5rem;
+            font-family: var(--font-secondary);
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--color-primary);
+        }
+        body {
+            background-color: #0000AA; /* BSOD Blue */
+            color: #FFFFFF; /* White text */
+        }
+        .museum-header {
+            background-color: #0000AA;
+        }
+        .exhibit-card {
+            background-color: #FFFFFF;
+            color: #000000;
+        }
+        .exhibit-card .card-header h3 {
+            color: #0000AA;
+        }
+        .department-title {
+            color: #FFFFFF;
+            border-bottom: 2px solid #FFFFFF;
+        }
+        .museum-footer {
+            background-color: #000080;
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body>
+    <nav class="museum-nav">
+        <div class="container">
+            <div class="logo">BSOD展</div>
+            <div class="nav-links">
+                <a href="#win-legacy">Windows Legacy</a>
+                <a href="#win-nt">Windows NT</a>
+                <a href="#win-modern">Windows Modern</a>
+                <a href="#other-os">Other OS</a>
+                <a href="#retro-console">Retro & Console</a>
+                <a href="#server-vm">Server & VM</a>
+                <a href="#application">Application</a>
+                <a href="#special">Special</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="museum-header">
+        <div class="container">
+            <h1>BSOD & Crash Screen展</h1>
+            <p>コンピュータの歴史に刻まれた、様々なOSのクラッシュ画面。その絶望と美しさの世界へようこそ。</p>
+            <a href="win95_bsod.html" class="btn" style="margin-top: 20px;">展示を巡る</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Windows Legacy -->
+        <section id="win-legacy" class="department">
+            <div class="container">
+                <h2 class="department-title">Windows Legacy 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="win10_error.html" target="_blank"><div class="card-header"><h3>Windows 1.0</h3></div><div class="card-body"><p>初期Windowsのシンプルなエラー表示。メモリ不足は永遠の課題。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win31_bsod.html" target="_blank"><div class="card-header"><h3>Windows 3.1</h3></div><div class="card-body"><p>Ctrl+Alt+Delが唯一の救いだった、初期のブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win95_bsod.html" target="_blank"><div class="card-header"><h3>Windows 95/98</h3></div><div class="card-body"><p>最も象徴的で、多くの人々の記憶に残るクラシックなブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="winme_bsod.html" target="_blank"><div class="card-header"><h3>Windows Me</h3></div><div class="card-body"><p>不安定さの象徴。頻繁に表示され、ユーザーを悩ませたブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="wince_bsod.html" target="_blank"><div class="card-header"><h3>Windows CE</h3></div><div class="card-body"><p>組み込みシステムやPDAで見られた、コンパクトなブルースクリーン。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Windows NT Family -->
+        <section id="win-nt" class="department">
+            <div class="container">
+                <h2 class="department-title">Windows NT系 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="winnt4_bsod.html" target="_blank"><div class="card-header"><h3>Windows NT 4.0</h3></div><div class="card-body"><p>より詳細な技術情報が表示される、プロフェッショナル向けのブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win2k_bsod.html" target="_blank"><div class="card-header"><h3>Windows 2000</h3></div><div class="card-body"><p>NT系の安定性を引き継ぎつつも、時折姿を現す青い画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="winxp_bsod.html" target="_blank"><div class="card-header"><h3>Windows XP</h3></div><div class="card-body"><p>長期間にわたり愛されたOSの、見慣れたエラー画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win7_bsod.html" target="_blank"><div class="card-header"><h3>Windows 7</h3></div><div class="card-body"><p>洗練されたUIの裏で、システムの問題を静かに告げるブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="irql_bsod.html" target="_blank"><div class="card-header"><h3>IRQL_NOT_LESS_OR_EQUAL</h3></div><div class="card-body"><p>ドライバ関連で頻発する、Windowsの代表的なブルースクリーンエラー。</p></div></a></div>
+                    <div class="exhibit-card"><a href="bad_pool_caller_bsod.html" target="_blank"><div class="card-header"><h3>BAD_POOL_CALLER</h3></div><div class="card-body"><p>メモリ管理の不整合を示す、Windowsの深刻なブルースクリーンエラー。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Windows Modern -->
+        <section id="win-modern" class="department">
+            <div class="container">
+                <h2 class="department-title">Windows Modern 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="win8_bsod.html" target="_blank"><div class="card-header"><h3>Windows 8</h3></div><div class="card-body"><p>悲しい顔文字はそのままに、QRコードが廃止された過渡期のデザイン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win10_bsod.html" target="_blank"><div class="card-header"><h3>Windows 10</h3></div><div class="card-body"><p>QRコードと悲しい顔文字が特徴的な、現代的なブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="win11_bsod.html" target="_blank"><div class="card-header"><h3>Windows 11</h3></div><div class="card-body"><p>黒い背景に変わった「ブラックスクリーン」。新しい時代の到来を告げる。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Other OSes -->
+        <section id="other-os" class="department">
+            <div class="container">
+                <h2 class="department-title">その他のOS 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="macos_panic.html" target="_blank"><div class="card-header"><h3>macOS Kernel Panic</h3></div><div class="card-body"><p>多言語で再起動を促す、Appleのエレガントなパニック画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="linux_panic.html" target="_blank"><div class="card-header"><h3>Linux Kernel Panic</h3></div><div class="card-body"><p>サーバー管理者にはお馴染み。コンソールに表示される無慈悲なメッセージ。</p></div></a></div>
+                    <div class="exhibit-card"><a href="ubuntu_panic.html" target="_blank"><div class="card-header"><h3>Ubuntu Kernel Panic</h3></div><div class="card-body"><p>Ubuntu特有の紫がかった背景色。Linuxのもう一つの顔。</p></div></a></div>
+                    <div class="exhibit-card"><a href="freebsd_panic.html" target="_blank"><div class="card-header"><h3>FreeBSD Kernel Panic</h3></div><div class="card-body"><p>BSD系のOSで見られる、伝統的なカーネルパニック画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="chromeos_crash.html" target="_blank"><div class="card-header"><h3>ChromeOS Recovery</h3></div><div class="card-body"><p>「Chrome OS が存在しないか、破損しています。」リカバリーを求める、シンプルな画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="android_crash.html" target="_blank"><div class="card-header"><h3>Android System Crash</h3></div><div class="card-body"><p>「問題が発生したため、System UIを終了します。」見慣れたダイアログ。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Retro & Console -->
+        <section id="retro-console" class="department">
+            <div class="container">
+                <h2 class="department-title">レトロ＆コンソール 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="amiga_guru.html" target="_blank"><div class="card-header"><h3>Amiga Guru Meditation</h3></div><div class="card-body"><p>赤い点滅が印象的。80年代ホビーパソコンのカルト的エラー画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="ps2_rsod.html" target="_blank"><div class="card-header"><h3>PlayStation 2 RSOD</h3></div><div class="card-body"><p>ディスク読み込みエラー。ゲーマーにトラウマを植え付けた赤い恐怖。</p></div></a></div>
+                    <div class="exhibit-card"><a href="classic_mac_error.html" target="_blank"><div class="card-header"><h3>Classic Mac OS Error</h3></div><div class="card-body"><p>「Sad Mac」と「爆弾」アイコン。Macintoshユーザーの悪夢。</p></div></a></div>
+                    <div class="exhibit-card"><a href="atari_bombs.html" target="_blank"><div class="card-header"><h3>Atari ST Bombs</h3></div><div class="card-body"><p>画面いっぱいに爆弾が並ぶ。Atariユーザーにはお馴染みの光景。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Server & Virtualization -->
+        <section id="server-vm" class="department">
+            <div class="container">
+                <h2 class="department-title">サーバー＆仮想化 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="vmware_psod.html" target="_blank"><div class="card-header"><h3>VMware ESXi PSOD</h3></div><div class="card-body"><p>紫色の診断画面。仮想化環境の深刻なエラーを告げる。</p></div></a></div>
+                    <div class="exhibit-card"><a href="virtualbox_guru.html" target="_blank"><div class="card-header"><h3>VirtualBox Guru Meditation</h3></div><div class="card-body"><p>Amigaへのオマージュ。仮想マシンが停止した際に表示される。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Errors -->
+        <section id="application" class="department">
+            <div class="container">
+                <h2 class="department-title">アプリケーションエラー 部門</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="twitter_fail_whale.html" target="_blank"><div class="card-header"><h3>Twitter Fail Whale</h3></div><div class="card-body"><p>初期Twitterの象徴。サーバー過負荷時に現れた伝説のクジラ。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Special Exhibition -->
+        <section id="special" class="department">
+            <div class="container">
+                <h2 class="department-title">特別展示</h2>
+                <div class="exhibit-grid">
+                    <div class="exhibit-card"><a href="vista_rsod.html" target="_blank"><div class="card-header"><h3>Windows RSOD</h3></div><div class="card-body"><p>一部のベータ版Windowsで見られた、より深刻なエラーを示す赤い画面。</p></div></a></div>
+                    <div class="exhibit-card"><a href="reactos_bsod.html" target="_blank"><div class="card-header"><h3>ReactOS</h3></div><div class="card-body"><p>Windows互換OSに見られる、本家そっくりのブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="wine_bsod.html" target="_blank"><div class="card-header"><h3>Wine</h3></div><div class="card-body"><p>Linux上でWindowsアプリを動かす際に現れる、仮想のブルースクリーン。</p></div></a></div>
+                    <div class="exhibit-card"><a href="qr_code_bsod.html" target="_blank"><div class="card-header"><h3>QRコード付きBSOD</h3></div><div class="card-body"><p>スマートフォンでエラー情報を素早く検索できる、現代的なアプローチ。</p></div></a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="museum-footer">
+        <div class="container">
+            <p>&copy; 2025 BSOD & Crash Screen展. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

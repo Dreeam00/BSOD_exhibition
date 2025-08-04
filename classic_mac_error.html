@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Classic Mac OS Error</title>
+    <style>
+        body {
+            background-color: #FFFFFF;
+            color: #000000;
+            font-family: 'Geneva', 'Chicago', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            flex-direction: column;
+        }
+        .error-image {
+            width: 150px; /* Adjust size as needed */
+            height: auto;
+            margin-bottom: 20px;
+        }
+        .message {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .sub-message {
+            font-size: 18px;
+        }
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="sadMac" class="">
+        <img src="images/sad_mac.png" alt="Sad Mac" class="error-image">
+        <div class="message">Sorry, a system error occurred.</div>
+        <div class="sub-message">ID = 02</div>
+    </div>
+
+    <div id="bomb" class="hidden">
+        <img src="images/bomb_icon.png" alt="Bomb" class="error-image">
+        <div class="message">A system error occurred.</div>
+        <div class="sub-message">Type 11<br>Restart</div>
+    </div>
+
+    <button onclick="toggleError()">Toggle Error</button>
+
+    <script>
+        function toggleError() {
+            const sadMac = document.getElementById('sadMac');
+            const bomb = document.getElementById('bomb');
+            if (sadMac.classList.contains('hidden')) {
+                sadMac.classList.remove('hidden');
+                bomb.classList.add('hidden');
+            } else {
+                sadMac.classList.add('hidden');
+                bomb.classList.remove('hidden');
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amiga Guru Meditation</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+        body {
+            background-color: #000000;
+            color: #FF0000;
+            font-family: 'VT323', monospace;
+            font-size: 24px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            border: 5px solid #FF0000;
+            padding: 40px;
+            animation: blink-border 1s steps(2, start) infinite;
+        }
+        @keyframes blink-border {
+            to {
+                border-color: #000000;
+            }
+        }
+        p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p>Software Failure. Press left mouse button to continue.</p>
+        <p>Guru Meditation #00000004.00000408</p>
+    </div>
+</body>
+</html>

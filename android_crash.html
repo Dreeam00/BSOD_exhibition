@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>Android System Crash</title>
+    <style>
+        body {
+            background-color: #EEEEEE;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .dialog {
+            background-color: #FFFFFF;
+            border-radius: 4px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 300px;
+            padding: 24px;
+        }
+        h2 {
+            font-size: 20px;
+            margin: 0 0 16px;
+            color: #212121;
+        }
+        p {
+            font-size: 16px;
+            color: #616161;
+            margin: 0 0 24px;
+        }
+        .buttons {
+            text-align: right;
+        }
+        .button {
+            background-color: transparent;
+            border: none;
+            color: #009688;
+            font-weight: 500;
+            padding: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="dialog">
+        <h2>System UI has stopped</h2>
+        <p>The application System UI has stopped unexpectedly. Please try again.</p>
+        <div class="buttons">
+            <button class="button">CLOSE</button>
+        </div>
+    </div>
+</body>
+</html>

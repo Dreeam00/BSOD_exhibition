@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FreeBSD Kernel Panic</title>
+    <style>
+        body {
+            background-color: #000000;
+            color: #FFFFFF;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            padding: 10px;
+            white-space: pre;
+        }
+    </style>
+</head>
+<body>
+panic: some_panic_reason
+cpuid = 0
+KDB: enter: panic
+stack backtrace:
+#0 0xffffffff808c1234 at panic+0x123
+#1 0xffffffff808c1234 at some_function+0x456
+#2 0xffffffff808c1234 at another_function+0x789
+#3 0xffffffff808c1234 at main+0xabc
+#4 0xffffffff808c1234 at call_from_assembly+0xdef
+
+Uptime: 1h23m45s
+</body>
+</html>
